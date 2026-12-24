@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Vince Jheo B. Sudaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="night-sky">
+
+        <div class="moon"></div>
+        <div class="stars"></div>
+        <div class="shooting-star"></div>
+
+        <svg class="sky-art" viewBox="0 0 1440 900"
+             preserveAspectRatio="xMidYMid slice">
+
+            <path class="swirl swirl-one"
+            d="M-100 300 C200 50 350 500 600 250 S1000 100 1500 300"/>
+
+            <path class="swirl swirl-two"
+            d="M-100 500 C250 250 400 750 700 450 S1100 250 1500 500"/>
+
+            <path class="swirl swirl-three"
+            d="M-100 750 C250 500 500 900 800 650 S1200 450 1500 700"/>
+
+            <path class="swirl swirl-four"
+            d="M300 100 C500 0 700 250 900 100 S1200 50 1500 180"/>
+
+        </svg>
+    </div>
+
+
+
+
+        <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main> 
+        <section class="section">
+            <h2>Contact Me</h2>
+            <p>If you have any questions or would like to get in touch, please feel free to reach out to me using the contact form below.</p>
+
+            <form id="contact-form" action="contact.form"> 
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+                <p id="form-message"></p>
+
+                <div class="contact-info">
+                    <p><strong>Email:</strong> JheoSudaria@gmail.com</p>
+                    <p><strong>Phone:</strong> 09078851326 </p>
+                    <p><strong>GitHub:</strong> <a href="https://github.com/jheosudaria-hash" target="_blank">GitHub</a></p>
+                </div>
+            </form>
+    </main>
+
+     <footer>
+        <p>&copy; <span id="year"></span> Vince Jheo B. Sudaria. All rights reserved.</p>
+    </footer>
+
+      <script src="script.js"></script>
+
+
+    </svg>
+
+
+</div>
+</body>
+</html>
